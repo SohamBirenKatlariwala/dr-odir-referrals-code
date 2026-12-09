@@ -1,0 +1,24 @@
+{
+ "excess_per_1000": 105.82455906115084,
+ "false_referrals_per_1000": 285.999994,
+ "excess_share_of_false": 0.370015948535827,
+ "rd_crude": 0.3102960725704281,
+ "rd_resolution_std": 0.3067956214738386,
+ "ref_rate_by_res_min_max": [
+  0.05138339920948617,
+  0.2229885057471264
+ ],
+ "rd_by_res_min_max": [
+  0.25617191404297845,
+  0.46072574399822974
+ ],
+ "fellow_dr_share_copath": 0.08647342995169083,
+ "fellow_dr_share_ref": 0.08303715670436188,
+ "odir_spec_reference_only": 0.8302638664512655,
+ "rd_by_age_band": [
+  0.3768,
+  0.2832,
+  0.3222,
+  0.2531
+ ]
+}

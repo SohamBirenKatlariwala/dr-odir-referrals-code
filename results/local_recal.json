@@ -1,0 +1,36 @@
+{
+ "calibration_patients": 1050,
+ "evaluation_eyes": 4900,
+ "calibration_referable_eyes": 373,
+ "calibration_normal_eyes": 902,
+ "DDR (primary)": {
+  "thresholds": [
+   0.09,
+   -0.522,
+   -0.083
+  ],
+  "eval_referral_rate_all_eyes": 0.39156462585034013,
+  "eval_sens_referable_eyes": 0.8300733496332519,
+  "eval_normal_rate": 0.17175862593099256
+ },
+ "ODIR, sensitivity 0.90": {
+  "thresholds": [
+   -2.0179998874664307,
+   -2.8010001182556152,
+   -2.684000015258789
+  ],
+  "eval_referral_rate_all_eyes": 0.61,
+  "eval_sens_referable_eyes": 0.9295028524857375,
+  "eval_normal_rate": 0.42726858185134525
+ },
+ "ODIR, specificity 0.95": {
+  "thresholds": [
+   1.2690000534057617,
+   1.5130000114440918,
+   1.2799999713897705
+  ],
+  "eval_referral_rate_all_eyes": 0.24299319727891155,
+  "eval_sens_referable_eyes": 0.6980440097799511,
+  "eval_normal_rate": 0.05198358413132695
+ }
+}

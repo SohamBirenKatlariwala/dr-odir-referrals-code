@@ -1,0 +1,2 @@
+image,seed,f_local_fp32,note
+2102_left.jpg,0,-477.687,Kaggle fp16 score was NaN (overflow); replaced by local fp32 re-score

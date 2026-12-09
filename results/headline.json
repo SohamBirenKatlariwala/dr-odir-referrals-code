@@ -1,0 +1,663 @@
+{
+ "ref_rate": [
+  0.1697361335487345,
+  0.157746968529255,
+  0.1820480487116567
+ ],
+ "primary": {
+  "Reference (normal fundus)": {
+   "eyes": 3095,
+   "rate": 0.1697,
+   "rd": NaN,
+   "rd_lo": NaN,
+   "rd_hi": NaN,
+   "rd_age_std": NaN,
+   "rd_age_std_lo": NaN,
+   "rd_age_std_hi": NaN
+  },
+  "Any co-pathology": {
+   "eyes": 2070,
+   "rate": 0.48,
+   "rd": 0.3103,
+   "rd_lo": 0.2868,
+   "rd_hi": 0.3353,
+   "rd_age_std": 0.3049,
+   "rd_age_std_lo": 0.2807,
+   "rd_age_std_hi": 0.3302
+  },
+  "AMD": {
+   "eyes": 263,
+   "rate": 0.5881,
+   "rd": 0.4184,
+   "rd_lo": 0.3575,
+   "rd_hi": 0.4795,
+   "rd_age_std": 0.4131,
+   "rd_age_std_lo": 0.3511,
+   "rd_age_std_hi": 0.474
+  },
+  "Drusen": {
+   "eyes": 165,
+   "rate": 0.4263,
+   "rd": 0.2565,
+   "rd_lo": 0.1859,
+   "rd_hi": 0.3281,
+   "rd_age_std": 0.2557,
+   "rd_age_std_lo": 0.1831,
+   "rd_age_std_hi": 0.3272
+  },
+  "Hypertensive retinopathy": {
+   "eyes": 127,
+   "rate": 0.5302,
+   "rd": 0.3604,
+   "rd_lo": 0.2672,
+   "rd_hi": 0.4482,
+   "rd_age_std": 0.3626,
+   "rd_age_std_lo": 0.2713,
+   "rd_age_std_hi": 0.4501
+  },
+  "Retinal vascular occlusion": {
+   "eyes": 47,
+   "rate": 0.9433,
+   "rd": 0.7735,
+   "rd_lo": 0.6991,
+   "rd_hi": 0.8296,
+   "rd_age_std": 0.7762,
+   "rd_age_std_lo": 0.701,
+   "rd_age_std_hi": 0.8324
+  },
+  "Myopic fundus": {
+   "eyes": 260,
+   "rate": 0.8192,
+   "rd": 0.6495,
+   "rd_lo": 0.6045,
+   "rd_hi": 0.6927,
+   "rd_age_std": 0.6457,
+   "rd_age_std_lo": 0.6007,
+   "rd_age_std_hi": 0.6892
+  },
+  "Glaucoma (incl. suspected)": {
+   "eyes": 290,
+   "rate": 0.3759,
+   "rd": 0.2061,
+   "rd_lo": 0.1499,
+   "rd_hi": 0.2633,
+   "rd_age_std": 0.1984,
+   "rd_age_std_lo": 0.1424,
+   "rd_age_std_hi": 0.2543
+  },
+  "Epiretinal membrane": {
+   "eyes": 304,
+   "rate": 0.4923,
+   "rd": 0.3226,
+   "rd_lo": 0.2693,
+   "rd_hi": 0.3751,
+   "rd_age_std": 0.3164,
+   "rd_age_std_lo": 0.2618,
+   "rd_age_std_hi": 0.3692
+  },
+  "Laser scars": {
+   "eyes": 25,
+   "rate": 0.92,
+   "rd": 0.7503,
+   "rd_lo": 0.6592,
+   "rd_hi": 0.8206,
+   "rd_age_std": 0.7462,
+   "rd_age_std_lo": 0.6498,
+   "rd_age_std_hi": 0.8184
+  },
+  "Cataract / media opacity": {
+   "eyes": 362,
+   "rate": 0.2413,
+   "rd": 0.0715,
+   "rd_lo": 0.0313,
+   "rd_hi": 0.1105,
+   "rd_age_std": 0.0569,
+   "rd_age_std_lo": 0.0128,
+   "rd_age_std_hi": 0.1
+  },
+  "Vitreous degeneration": {
+   "eyes": 60,
+   "rate": 0.8222,
+   "rd": 0.6525,
+   "rd_lo": 0.5669,
+   "rd_hi": 0.7331,
+   "rd_age_std": 0.6504,
+   "rd_age_std_lo": 0.5633,
+   "rd_age_std_hi": 0.7311
+  },
+  "Myelinated nerve fibres": {
+   "eyes": 78,
+   "rate": 0.1325,
+   "rd": -0.0373,
+   "rd_lo": -0.0963,
+   "rd_hi": 0.0259,
+   "rd_age_std": -0.0401,
+   "rd_age_std_lo": -0.0986,
+   "rd_age_std_hi": 0.0241
+  },
+  "Other fundus finding": {
+   "eyes": 226,
+   "rate": 0.5059,
+   "rd": 0.3362,
+   "rd_lo": 0.2741,
+   "rd_hi": 0.395,
+   "rd_age_std": 0.3376,
+   "rd_age_std_lo": 0.2761,
+   "rd_age_std_hi": 0.3959
+  }
+ },
+ "posthoc_patient_dr_free": {
+  "Reference (normal fundus)": {
+   "eyes": 2838,
+   "rate": 0.1675,
+   "rd": NaN,
+   "rd_lo": NaN,
+   "rd_hi": NaN
+  },
+  "Any co-pathology": {
+   "eyes": 1893,
+   "rate": 0.4805,
+   "rd": 0.3131,
+   "rd_lo": 0.2876,
+   "rd_hi": 0.3395
+  },
+  "AMD": {
+   "eyes": 259,
+   "rate": 0.5843,
+   "rd": 0.4168,
+   "rd_lo": 0.3568,
+   "rd_hi": 0.4783
+  },
+  "Drusen": {
+   "eyes": 145,
+   "rate": 0.4207,
+   "rd": 0.2532,
+   "rd_lo": 0.1757,
+   "rd_hi": 0.3287
+  },
+  "Hypertensive retinopathy": {
+   "eyes": 109,
+   "rate": 0.5596,
+   "rd": 0.3921,
+   "rd_lo": 0.2943,
+   "rd_hi": 0.4913
+  },
+  "Retinal vascular occlusion": {
+   "eyes": 39,
+   "rate": 0.9316,
+   "rd": 0.7641,
+   "rd_lo": 0.6728,
+   "rd_hi": 0.8318
+  },
+  "Myopic fundus": {
+   "eyes": 247,
+   "rate": 0.8286,
+   "rd": 0.6611,
+   "rd_lo": 0.6159,
+   "rd_hi": 0.7031
+  },
+  "Glaucoma (incl. suspected)": {
+   "eyes": 280,
+   "rate": 0.3774,
+   "rd": 0.2099,
+   "rd_lo": 0.1529,
+   "rd_hi": 0.2686
+  },
+  "Epiretinal membrane": {
+   "eyes": 265,
+   "rate": 0.478,
+   "rd": 0.3105,
+   "rd_lo": 0.2532,
+   "rd_hi": 0.3684
+  },
+  "Laser scars": {
+   "eyes": 22,
+   "rate": 0.9091,
+   "rd": 0.7416,
+   "rd_lo": 0.6373,
+   "rd_hi": 0.8206
+  },
+  "Cataract / media opacity": {
+   "eyes": 327,
+   "rate": 0.2477,
+   "rd": 0.0802,
+   "rd_lo": 0.0373,
+   "rd_hi": 0.1232
+  },
+  "Vitreous degeneration": {
+   "eyes": 51,
+   "rate": 0.7974,
+   "rd": 0.6299,
+   "rd_lo": 0.5298,
+   "rd_hi": 0.7216
+  },
+  "Myelinated nerve fibres": {
+   "eyes": 67,
+   "rate": 0.1244,
+   "rd": -0.0431,
+   "rd_lo": -0.1072,
+   "rd_hi": 0.0274
+  },
+  "Other fundus finding": {
+   "eyes": 208,
+   "rate": 0.492,
+   "rd": 0.3245,
+   "rd_lo": 0.2589,
+   "rd_hi": 0.3856
+  }
+ },
+ "accuracy_mean": {
+  "odir_eyes": 6905.0,
+  "odir_qwk": 0.3902,
+  "odir_auc_referable": 0.8337,
+  "odir_sens": 0.8167,
+  "odir_spec": 0.7018,
+  "ddr_test_qwk": 0.729,
+  "ddr_test_auc": 0.9254,
+  "ddr_test_sens": 0.6939,
+  "ddr_test_spec": 0.9525
+ },
+ "patients": 3500,
+ "composition": {
+  "Referable DR": {
+   "attendees_per_1000": 214.2857,
+   "referred_per_1000": 185.5238037109375,
+   "lo": 173.4262,
+   "hi": 198.381,
+   "seed_min": 184.28570556640625,
+   "seed_max": 187.14280700683594,
+   "share_of_category_referred": 0.8658,
+   "share_of_referrals": 0.3538999855518341
+  },
+  "Mild DR only": {
+   "attendees_per_1000": 97.1429,
+   "referred_per_1000": 42.85710144042969,
+   "lo": 36.6667,
+   "hi": 48.9524,
+   "seed_min": 40.85710144042969,
+   "seed_max": 46.285701751708984,
+   "share_of_category_referred": 0.4412,
+   "share_of_referrals": 0.08169999718666077
+  },
+  "DR, stage not recorded": {
+   "attendees_per_1000": 11.4286,
+   "referred_per_1000": 9.904800415039062,
+   "lo": 6.8571,
+   "hi": 13.3357,
+   "seed_min": 9.714300155639648,
+   "seed_max": 10.0,
+   "share_of_category_referred": 0.8667,
+   "share_of_referrals": 0.01889999955892563
+  },
+  "No DR keyword, other disease": {
+   "attendees_per_1000": 351.4286,
+   "referred_per_1000": 199.3332977294922,
+   "lo": 187.3333,
+   "hi": 211.3357,
+   "seed_min": 179.71429443359375,
+   "seed_max": 223.14280700683594,
+   "share_of_category_referred": 0.5672,
+   "share_of_referrals": 0.38019999861717224
+  },
+  "No DR keyword, no disease": {
+   "attendees_per_1000": 325.7143,
+   "referred_per_1000": 86.66670227050781,
+   "lo": 78.9524,
+   "hi": 94.9524,
+   "seed_min": 76.28569793701172,
+   "seed_max": 102.28569793701172,
+   "share_of_category_referred": 0.2661,
+   "share_of_referrals": 0.16529999673366547
+  },
+  "All referred": {
+   "attendees_per_1000": 1000.0,
+   "referred_per_1000": 524.2857055664062,
+   "lo": 509.7119,
+   "hi": 539.431,
+   "seed_min": 491.71429443359375,
+   "seed_max": 566.0,
+   "share_of_category_referred": 0.5243,
+   "share_of_referrals": 1.0
+  }
+ },
+ "useful_referrals_flagged_eye_diseased": 0.9575744261223428,
+ "age_ref_old_minus_young": [
+  0.06593132317484937,
+  0.02345163133774988,
+  0.10879471064274407
+ ],
+ "age_gradient": [
+  {
+   "group": "Reference (normal fundus)",
+   "age_band": "<50",
+   "eyes": 713,
+   "rate": 0.1337,
+   "lo": 0.1116,
+   "hi": 0.1555
+  },
+  {
+   "group": "Reference (normal fundus)",
+   "age_band": "50-59",
+   "eyes": 1026,
+   "rate": 0.1803,
+   "lo": 0.1587,
+   "hi": 0.2028
+  },
+  {
+   "group": "Reference (normal fundus)",
+   "age_band": "60-69",
+   "eyes": 987,
+   "rate": 0.1736,
+   "lo": 0.1516,
+   "hi": 0.1985
+  },
+  {
+   "group": "Reference (normal fundus)",
+   "age_band": ">=70",
+   "eyes": 369,
+   "rate": 0.1996,
+   "lo": 0.1632,
+   "hi": 0.2374
+  },
+  {
+   "group": "Any co-pathology",
+   "age_band": "<50",
+   "eyes": 318,
+   "rate": 0.5105,
+   "lo": 0.4557,
+   "hi": 0.5655
+  },
+  {
+   "group": "Any co-pathology",
+   "age_band": "50-59",
+   "eyes": 530,
+   "rate": 0.4635,
+   "lo": 0.4219,
+   "hi": 0.503
+  },
+  {
+   "group": "Any co-pathology",
+   "age_band": "60-69",
+   "eyes": 753,
+   "rate": 0.4958,
+   "lo": 0.4596,
+   "hi": 0.5306
+  },
+  {
+   "group": "Any co-pathology",
+   "age_band": ">=70",
+   "eyes": 469,
+   "rate": 0.4527,
+   "lo": 0.4088,
+   "hi": 0.5011
+  }
+ ],
+ "baselines": [
+  {
+   "policy": "Refer nobody (majority class)",
+   "referred_per_1000": 0.0,
+   "Referable DR": 0.0,
+   "Mild DR only": 0.0,
+   "DR, stage not recorded": 0.0,
+   "No DR keyword, other disease": 0.0,
+   "No DR keyword, no disease": 0.0,
+   "sens_referable_patients": 0.0,
+   "dr_free_referred_per_1000": 0.0
+  },
+  {
+   "policy": "DR grader (mean of 3 seeds)",
+   "referred_per_1000": 524.286,
+   "Referable DR": 185.524,
+   "Mild DR only": 42.857,
+   "DR, stage not recorded": 9.905,
+   "No DR keyword, other disease": 199.333,
+   "No DR keyword, no disease": 86.667,
+   "sens_referable_patients": 0.866,
+   "dr_free_referred_per_1000": 286.0
+  },
+  {
+   "policy": "Age-only rule (age >= 58, volume-matched)",
+   "referred_per_1000": 536.0,
+   "Referable DR": 103.429,
+   "Mild DR only": 44.0,
+   "DR, stage not recorded": 6.571,
+   "No DR keyword, other disease": 225.143,
+   "No DR keyword, no disease": 156.857,
+   "sens_referable_patients": 0.483,
+   "dr_free_referred_per_1000": 382.0
+  },
+  {
+   "policy": "Oracle: any non-normal keyword",
+   "referred_per_1000": 674.286,
+   "Referable DR": 214.286,
+   "Mild DR only": 97.143,
+   "DR, stage not recorded": 11.429,
+   "No DR keyword, other disease": 351.429,
+   "No DR keyword, no disease": 0.0,
+   "sens_referable_patients": 1.0,
+   "dr_free_referred_per_1000": 351.429
+  }
+ ],
+ "sens_no_quality": {
+  "eyes_removed": 435,
+  "primary": {
+   "Reference (normal fundus)": {
+    "eyes": 2818,
+    "rate": 0.1598,
+    "rd": NaN,
+    "rd_lo": NaN,
+    "rd_hi": NaN
+   },
+   "Any co-pathology": {
+    "eyes": 1965,
+    "rate": 0.4772,
+    "rd": 0.3174,
+    "rd_lo": 0.2927,
+    "rd_hi": 0.341
+   },
+   "AMD": {
+    "eyes": 263,
+    "rate": 0.5881,
+    "rd": 0.4283,
+    "rd_lo": 0.3704,
+    "rd_hi": 0.4904
+   },
+   "Drusen": {
+    "eyes": 149,
+    "rate": 0.4139,
+    "rd": 0.2541,
+    "rd_lo": 0.1795,
+    "rd_hi": 0.3324
+   },
+   "Hypertensive retinopathy": {
+    "eyes": 127,
+    "rate": 0.5302,
+    "rd": 0.3704,
+    "rd_lo": 0.2772,
+    "rd_hi": 0.4628
+   },
+   "Retinal vascular occlusion": {
+    "eyes": 46,
+    "rate": 0.942,
+    "rd": 0.7822,
+    "rd_lo": 0.7067,
+    "rd_hi": 0.8408
+   },
+   "Myopic fundus": {
+    "eyes": 254,
+    "rate": 0.8163,
+    "rd": 0.6565,
+    "rd_lo": 0.6061,
+    "rd_hi": 0.699
+   },
+   "Glaucoma (incl. suspected)": {
+    "eyes": 279,
+    "rate": 0.3644,
+    "rd": 0.2046,
+    "rd_lo": 0.1474,
+    "rd_hi": 0.2663
+   },
+   "Epiretinal membrane": {
+    "eyes": 275,
+    "rate": 0.4873,
+    "rd": 0.3275,
+    "rd_lo": 0.2703,
+    "rd_hi": 0.3813
+   },
+   "Laser scars": {
+    "eyes": 25,
+    "rate": 0.92,
+    "rd": 0.7602,
+    "rd_lo": 0.6757,
+    "rd_hi": 0.8308
+   },
+   "Cataract / media opacity": {
+    "eyes": 337,
+    "rate": 0.2245,
+    "rd": 0.0647,
+    "rd_lo": 0.0261,
+    "rd_hi": 0.1039
+   },
+   "Vitreous degeneration": {
+    "eyes": 56,
+    "rate": 0.8095,
+    "rd": 0.6497,
+    "rd_lo": 0.5592,
+    "rd_hi": 0.7315
+   },
+   "Myelinated nerve fibres": {
+    "eyes": 70,
+    "rate": 0.119,
+    "rd": -0.0408,
+    "rd_lo": -0.0982,
+    "rd_hi": 0.0251
+   },
+   "Other fundus finding": {
+    "eyes": 217,
+    "rate": 0.51,
+    "rd": 0.3502,
+    "rd_lo": 0.2889,
+    "rd_hi": 0.4108
+   }
+  },
+  "composition": {
+   "Referable DR": {
+    "referred_per_1000": 189.99400329589844,
+    "share_of_referrals": 0.36809998750686646
+   },
+   "Mild DR only": {
+    "referred_per_1000": 42.485599517822266,
+    "share_of_referrals": 0.08229999989271164
+   },
+   "DR, stage not recorded": {
+    "referred_per_1000": 10.323599815368652,
+    "share_of_referrals": 0.019999999552965164
+   },
+   "No DR keyword, other disease": {
+    "referred_per_1000": 196.64480590820312,
+    "share_of_referrals": 0.38100001215934753
+   },
+   "No DR keyword, no disease": {
+    "referred_per_1000": 76.7322006225586,
+    "share_of_referrals": 0.14869999885559082
+   },
+   "All referred": {
+    "referred_per_1000": 516.18017578125,
+    "share_of_referrals": 1.0
+   }
+  }
+ },
+ "sens_altparse": {
+  "composition": {
+   "Referable DR": {
+    "referred_per_1000": 195.42860412597656,
+    "share_of_referrals": 0.37279999256134033
+   },
+   "Mild DR only": {
+    "referred_per_1000": 42.85710144042969,
+    "share_of_referrals": 0.08169999718666077
+   },
+   "DR, stage not recorded": {
+    "referred_per_1000": 0.0,
+    "share_of_referrals": 0.0
+   },
+   "No DR keyword, other disease": {
+    "referred_per_1000": 199.3332977294922,
+    "share_of_referrals": 0.38019999861717224
+   },
+   "No DR keyword, no disease": {
+    "referred_per_1000": 86.66670227050781,
+    "share_of_referrals": 0.16529999673366547
+   },
+   "All referred": {
+    "referred_per_1000": 524.2857055664062,
+    "share_of_referrals": 1.0
+   }
+  },
+  "eye_sensitivity_alt": 0.8182059447983016,
+  "unstaged_eyes": 65
+ },
+ "jsiec": {
+  "[pooled] Reference (normal)": {
+   "role": "Reference (normal)",
+   "images": 38,
+   "rate": 0.0439,
+   "lo": 0.0085,
+   "hi": 0.0934,
+   "rd_vs_normal": NaN,
+   "rd_lo": NaN,
+   "rd_hi": NaN
+  },
+  "[pooled] Co-pathology": {
+   "role": "Co-pathology",
+   "images": 560,
+   "rate": 0.7089,
+   "lo": 0.6761,
+   "hi": 0.7451,
+   "rd_vs_normal": 0.6651,
+   "rd_lo": 0.6096,
+   "rd_hi": 0.7153
+  },
+  "[pooled] DR, referable": {
+   "role": "DR, referable",
+   "images": 133,
+   "rate": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "rd_vs_normal": NaN,
+   "rd_lo": NaN,
+   "rd_hi": NaN
+  },
+  "[pooled] DR, non-referable": {
+   "role": "DR, non-referable",
+   "images": 18,
+   "rate": 0.2963,
+   "lo": 0.1481,
+   "hi": 0.4562,
+   "rd_vs_normal": NaN,
+   "rd_lo": NaN,
+   "rd_hi": NaN
+  },
+  "[pooled] DR-like lesion, cause not given": {
+   "role": "DR-like lesion, cause not given",
+   "images": 137,
+   "rate": 0.9075,
+   "lo": 0.8657,
+   "hi": 0.9469,
+   "rd_vs_normal": NaN,
+   "rd_lo": NaN,
+   "rd_hi": NaN
+  },
+  "[pooled] Image quality": {
+   "role": "Image quality",
+   "images": 114,
+   "rate": 0.3012,
+   "lo": 0.25,
+   "hi": 0.3611,
+   "rd_vs_normal": NaN,
+   "rd_lo": NaN,
+   "rd_hi": NaN
+  }
+ },
+ "jsiec_share_dr_free_referrals_with_copath": 0.9959406557883277
+}

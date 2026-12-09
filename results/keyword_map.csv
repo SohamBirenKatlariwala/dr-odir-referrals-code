@@ -1,0 +1,103 @@
+keyword,eyes,role,label
+mild nonproliferative retinopathy,552,DR stage,DR1
+moderate non proliferative retinopathy,997,DR stage,DR2
+severe nonproliferative retinopathy,161,DR stage,DR3
+proliferative diabetic retinopathy,25,DR stage,DR4
+severe proliferative diabetic retinopathy,10,DR stage,DR4
+diabetic retinopathy,56,DR unstaged,"DR, stage unknown"
+suspicious diabetic retinopathy,2,DR unstaged,"DR, stage unknown"
+suspected diabetic retinopathy,2,DR unstaged,"DR, stage unknown"
+intraretinal hemorrhage,2,DR unstaged,"DR, stage unknown"
+intraretinal microvascular abnormality,2,DR unstaged,"DR, stage unknown"
+suspected microvascular anomalies,1,DR unstaged,"DR, stage unknown"
+suspected moderate non proliferative retinopathy,1,DR unstaged,"DR, stage unknown"
+dry age-related macular degeneration,228,co-pathology,AMD
+wet age-related macular degeneration,49,co-pathology,AMD
+age-related macular degeneration,3,co-pathology,AMD
+cataract,313,co-pathology,Cataract / media opacity
+refractive media opacity,63,co-pathology,Cataract / media opacity
+asteroid hyalosis,1,co-pathology,Cataract / media opacity
+silicone oil eye,1,co-pathology,Cataract / media opacity
+vitreous opacity,1,co-pathology,Cataract / media opacity
+suspected cataract,1,co-pathology,Cataract / media opacity
+drusen,180,co-pathology,Drusen
+macular epiretinal membrane,201,co-pathology,Epiretinal membrane
+epiretinal membrane,187,co-pathology,Epiretinal membrane
+epiretinal membrane over the macula,14,co-pathology,Epiretinal membrane
+optic disk epiretinal membrane,1,co-pathology,Epiretinal membrane
+suspected macular epimacular membrane,1,co-pathology,Epiretinal membrane
+glaucoma,282,co-pathology,Glaucoma (incl. suspected)
+suspected glaucoma,44,co-pathology,Glaucoma (incl. suspected)
+hypertensive retinopathy,193,co-pathology,Hypertensive retinopathy
+arteriosclerosis,1,co-pathology,Hypertensive retinopathy
+laser spot,95,co-pathology,Laser scars
+post retinal laser surgery,18,co-pathology,Laser scars
+post laser photocoagulation,10,co-pathology,Laser scars
+fundus laser photocoagulation spots,2,co-pathology,Laser scars
+myelinated nerve fibers,99,co-pathology,Myelinated nerve fibres
+pathological myopia,246,co-pathology,Myopic fundus
+myopia retinopathy,15,co-pathology,Myopic fundus
+myopic retinopathy,4,co-pathology,Myopic fundus
+myopic maculopathy,3,co-pathology,Myopic fundus
+spotted membranous change,30,co-pathology,Other fundus finding
+tessellated fundus,29,co-pathology,Other fundus finding
+maculopathy,28,co-pathology,Other fundus finding
+chorioretinal atrophy,26,co-pathology,Other fundus finding
+retinal pigmentation,21,co-pathology,Other fundus finding
+white vessel,19,co-pathology,Other fundus finding
+peripapillary atrophy,16,co-pathology,Other fundus finding
+retinitis pigmentosa,13,co-pathology,Other fundus finding
+optic disc edema,10,co-pathology,Other fundus finding
+retinochoroidal coloboma,9,co-pathology,Other fundus finding
+atrophic change,7,co-pathology,Other fundus finding
+optic nerve atrophy,7,co-pathology,Other fundus finding
+depigmentation of the retinal pigment epithelium,5,co-pathology,Other fundus finding
+pigment epithelium proliferation,4,co-pathology,Other fundus finding
+old chorioretinopathy,4,co-pathology,Other fundus finding
+chorioretinal atrophy with pigmentation proliferation,4,co-pathology,Other fundus finding
+abnormal pigment,3,co-pathology,Other fundus finding
+retina fold,3,co-pathology,Other fundus finding
+idiopathic choroidal neovascularization,3,co-pathology,Other fundus finding
+rhegmatogenous retinal detachment,2,co-pathology,Other fundus finding
+macular hole,2,co-pathology,Other fundus finding
+atrophy,2,co-pathology,Other fundus finding
+vessel tortuosity,2,co-pathology,Other fundus finding
+punctate inner choroidopathy,2,co-pathology,Other fundus finding
+morning glory syndrome,2,co-pathology,Other fundus finding
+retinal pigment epithelial hypertrophy,2,co-pathology,Other fundus finding
+pigmentation disorder,2,co-pathology,Other fundus finding
+retinal pigment epithelium atrophy,1,co-pathology,Other fundus finding
+oval yellow-white atrophy,1,co-pathology,Other fundus finding
+suspected retinal vascular sheathing,1,co-pathology,Other fundus finding
+macular coloboma,1,co-pathology,Other fundus finding
+wedge-shaped change,1,co-pathology,Other fundus finding
+wedge white line change,1,co-pathology,Other fundus finding
+old choroiditis,1,co-pathology,Other fundus finding
+congenital choroidal coloboma,1,co-pathology,Other fundus finding
+retinal artery macroaneurysm,1,co-pathology,Other fundus finding
+glial remnants anterior to the optic disc,1,co-pathology,Other fundus finding
+vascular loops,1,co-pathology,Other fundus finding
+diffuse chorioretinal atrophy,1,co-pathology,Other fundus finding
+optic discitis,1,co-pathology,Other fundus finding
+retinal vascular sheathing,1,co-pathology,Other fundus finding
+choroidal nevus,1,co-pathology,Other fundus finding
+suspected retinitis pigmentosa,1,co-pathology,Other fundus finding
+diffuse retinal atrophy,1,co-pathology,Other fundus finding
+suspected abnormal color of optic disc,1,co-pathology,Other fundus finding
+macular pigmentation disorder,1,co-pathology,Other fundus finding
+retinal detachment,1,co-pathology,Other fundus finding
+central serous chorioretinopathy,1,co-pathology,Other fundus finding
+branch retinal vein occlusion,26,co-pathology,Retinal vascular occlusion
+central retinal vein occlusion,10,co-pathology,Retinal vascular occlusion
+old branch retinal vein occlusion,6,co-pathology,Retinal vascular occlusion
+central retinal artery occlusion,4,co-pathology,Retinal vascular occlusion
+branch retinal artery occlusion,3,co-pathology,Retinal vascular occlusion
+old central retinal vein occlusion,3,co-pathology,Retinal vascular occlusion
+vitreous degeneration,72,co-pathology,Vitreous degeneration
+lens dust,408,image quality,quality keyword
+low image quality,21,image quality,quality keyword
+optic disk photographically invisible,5,image quality,quality keyword
+anterior segment image,2,image quality,quality keyword
+image offset,1,image quality,quality keyword
+no fundus image,1,image quality,quality keyword
+normal fundus,3100,normal,
